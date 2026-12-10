@@ -1,0 +1,2 @@
+{
+  "Dependencies": null,"Name":"LingLock","DisplayName":"锁灵法座","GameVersion":1.131,"Version":4.3,"Desc":"[作者]\r\n    余生不过两万天\r\n[简介]\r\n给法座和炼法坛添加了锁灵和解锁按钮。\n锁灵：锁住阵眼所在格灵气，具体数值为聚灵值的2.999倍左右，随着聚灵值的增加会有一定的效果衰减。\n解锁：释放阵眼所在格的锁灵效果。\n注意事项1：锁定的灵气值根据阵眼所在格子的聚灵值动态变化，锁灵效果在阵眼移动或拆装之后会自动解除。\n注意事项2：当你地图灵气大于锁灵灵气的时候，建议解锁。\n","Author":"苏氏十三","UIPackage":null,"ID":"1970806197","Flag":1254908513,"Tags":["Building","Function","Usability","ExcludeRealmsHeaven"],"IncreasedDesc":"修改了锁灵的衰减逻辑","IsInsideCreat":false,"Previews":[],"ParentModInfo":null}
